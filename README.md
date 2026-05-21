@@ -18,5 +18,5 @@ python superelevation_interpolation.py <radius> <speed>
 python superelevation_interpolation.py 623.82 50
 ```
 
-## Academic Purposes
+## Research Purposes
 This code is designed for academic purposes in transportation engineering courses, specifically to demonstrate superelevation calculations and interpolation techniques in road design. At the same time, serves as started point for the automation of mathematical tasks related to interchange and freeways design. Penn State University (PSU), CE 421 Transportation Design. Spring 2026.
