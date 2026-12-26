@@ -23,14 +23,7 @@ def load_table_from_csv(csv_path):
 green_book_table = load_table_from_csv('Green_Book_Table RADIUS vs Maximum Elevation.csv')
 
 def find_design_superelevation(target_R, design_speed, table_data):
-    """
-    Find the design superelevation (ed) by interpolating for the given radius and design speed.
 
-    :param target_R: Target radius in feet
-    :param design_speed: Design speed in mph
-    :param table_data: Dict of table data
-    :return: Design superelevation in %, or None if out of range
-    """
     if design_speed not in table_data:
         raise ValueError(f"Design speed {design_speed} not in table data")
 
