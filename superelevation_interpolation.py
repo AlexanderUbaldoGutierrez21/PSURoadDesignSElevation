@@ -3,9 +3,10 @@ import sys
 
 def load_table_from_csv(csv_path):
     table_data = {}
-    with open(csv_path, 'r') as f:
+    with open(csv_path, 'r', newline='') as f:
         reader = csv.DictReader(f)
-        speeds = [int(col[1:]) for col in reader.fieldnames if col.startswith('V')]
+        fieldnames = reader.fieldnames or []
+        speeds = [int(col[1:]) for col in fieldnames if col and col.startswith('V')]
         for row in reader:
             e = float(row['e'])
             for speed in speeds:
